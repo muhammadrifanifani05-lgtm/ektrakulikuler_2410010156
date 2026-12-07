@@ -1,5 +1,5 @@
 # Ekstrakurikuler_2410010156
-
+Muhammad Rifani_2410010156
 Aplikasi desktop Java Swing (NetBeans) untuk mengelola data ekstrakurikuler sekolah dengan operasi **Simpan, Ubah, Hapus, dan Tampil** pada 7 tabel MySQL.
 
 ## Fitur
